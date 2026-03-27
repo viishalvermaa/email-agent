@@ -1,0 +1,13 @@
+langgraph
+
+langchain
+langchain-openai
+langchain-google-genai
+
+streamlit
+
+langfuse
+
+pydantic[email]
+
+python-dotenv
